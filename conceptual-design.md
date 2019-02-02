@@ -1,1 +1,0 @@
-# 3.beach cleaning robot machine:
